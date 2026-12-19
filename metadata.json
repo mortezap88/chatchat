@@ -1,0 +1,6 @@
+{
+  "name": "Mnemos Atelier — Tri-State Personal Learner",
+  "description": "Personal AI learning assistant separating immutable LLM State, verbatim Active Textbooks, and Decision-2-filtered My State with a 6-axis hierarchical tagging taxonomy and explicit reinterpretation sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
